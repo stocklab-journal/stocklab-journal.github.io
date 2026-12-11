@@ -1,6 +1,6 @@
-# StockLab iPhone — version d'essai
+# StockLab iPhone
 
-Application web installable (écran d'accueil de l'iPhone), en version d'essai.
+Application web installable sur l'écran d'accueil de l'iPhone.
 
 - Ce dépôt contient uniquement l'application construite, sans code source.
 - Il ne contient aucune donnée : les données restent sur l'appareil.
